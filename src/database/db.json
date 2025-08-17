@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": "81db",
+      "ntask": "Padmonchi",
+      "status": false
+    },
+    {
+      "id": "9d57",
+      "ntask": "What's up nigga?",
+      "status": false
+    },
+    {
+      "id": "1cb4",
+      "ntask": "Where is everyone?",
+      "status": false
+    },
+    {
+      "id": "988f",
+      "ntask": "Done with the chores?",
+      "status": false
+    },
+    {
+      "id": "11c6",
+      "ntask": "Done washing the clothes?",
+      "status": false
+    },
+    {
+      "id": "d2c6",
+      "ntask": "Done with coding?",
+      "status": false
+    },
+    {
+      "id": "ef0d",
+      "ntask": "Done with the financial analysis part?",
+      "status": false
+    }
+  ]
+}
